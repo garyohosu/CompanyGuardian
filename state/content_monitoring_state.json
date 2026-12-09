@@ -1,6 +1,6 @@
 {
   "ai-broker": {
-    "last_checked_at": "2026-12-09T17:46:13.165421",
+    "last_checked_at": "2026-12-09T17:51:21.238231",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-12-09",
@@ -10,9 +10,9 @@
     "target_id": "ai-broker"
   },
   "aozora-daily-translations": {
-    "last_checked_at": "2026-12-09T17:46:22.579067",
+    "last_checked_at": "2026-12-09T17:51:51.281974",
     "last_progress_changed_at": null,
-    "last_seen_content_hash": "e87c481082e2396fb82380f6969d2d0a27be74498c7c5408b2e7b669c3ac12c1",
+    "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-09-27",
     "last_seen_latest_url": "https://garyohosu.github.io/AozoraDailyTranslations/works/2026-09-27-the-heretical-sect/index.html",
     "last_seen_progress_value": null,
@@ -20,7 +20,7 @@
     "target_id": "aozora-daily-translations"
   },
   "auto-ai-blog": {
-    "last_checked_at": "2026-12-09T17:46:03.832406",
+    "last_checked_at": "2026-12-09T17:51:47.078070",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-08-31",
@@ -30,7 +30,7 @@
     "target_id": "auto-ai-blog"
   },
   "womens-magazine": {
-    "last_checked_at": "2026-12-09T17:46:19.414197",
+    "last_checked_at": "2026-12-09T17:51:26.816148",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-12-08",
