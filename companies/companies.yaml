@@ -22,6 +22,7 @@ companies:
     name: Auto AI Blog
     kind: virtual_company
     repo: garyohosu/auto-ai-blog
+    workflow: daily.yml
     site: https://garyohosu.github.io/auto-ai-blog/
     enabled: true
     portal_visible: true
@@ -183,6 +184,7 @@ companies:
     name: AozoraDailyTranslations
     kind: virtual_company
     repo: garyohosu/AozoraDailyTranslations
+    workflow: pages.yml
     site: https://garyohosu.github.io/AozoraDailyTranslations/
     enabled: true
     portal_visible: true
