@@ -1,6 +1,6 @@
 {
   "ai-broker": {
-    "last_checked_at": "2026-12-13T06:30:44.944659",
+    "last_checked_at": "2026-12-14T06:31:15.715937",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-12-11",
@@ -10,31 +10,31 @@
     "target_id": "ai-broker"
   },
   "aozora-daily-translations": {
-    "last_checked_at": "2026-12-13T06:30:51.386947",
+    "last_checked_at": "2026-12-14T06:30:44.472418",
     "last_progress_changed_at": null,
-    "last_seen_content_hash": "42068822edd0e3c2c05661d2c8c90796cbca2cf24afd3d3f29ddfc90ba1cec5f",
-    "last_seen_latest_date": "2026-12-10",
-    "last_seen_latest_url": "https://garyohosu.github.io/AozoraDailyTranslations/works/2026-12-10-shanghai-travelogue/index.html",
+    "last_seen_content_hash": "fb7a8e7e0e499a7ddf6e9eefa9f1d8477895919d7f52f0a767cbcdd3043e9950",
+    "last_seen_latest_date": "2026-12-13",
+    "last_seen_latest_url": "https://garyohosu.github.io/AozoraDailyTranslations/works/2026-12-13-the-ten-yen-note/index.html",
     "last_seen_progress_value": null,
-    "last_seen_title": "Shanghai Travelogue",
+    "last_seen_title": "The Ten-Yen Note",
     "target_id": "aozora-daily-translations"
   },
   "auto-ai-blog": {
-    "last_checked_at": "2026-12-13T06:31:03.867609",
+    "last_checked_at": "2026-12-14T06:30:34.177778",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
-    "last_seen_latest_date": "2026-12-09",
-    "last_seen_latest_url": "https://garyohosu.github.io/auto-ai-blog/ai-tools/comparison/2026/12/09/ai-policy-document-review.html",
+    "last_seen_latest_date": "2026-12-13",
+    "last_seen_latest_url": "https://garyohosu.github.io/auto-ai-blog/ai-tools/comparison/2026/12/13/ai-customer-feedback-digest.html",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "auto-ai-blog"
   },
   "womens-magazine": {
-    "last_checked_at": "2026-12-13T06:30:49.553176",
+    "last_checked_at": "2026-12-14T06:30:42.266219",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
-    "last_seen_latest_date": "2026-12-12",
-    "last_seen_latest_url": "https://garyohosu.github.io/WomensMagazine/2026/12/12/2026%E5%B9%B412%E6%9C%8812%E6%97%A5%E7%89%88-%E6%98%A5%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B5%E5%88%86%E7%BF%92%E6%85%A3/",
+    "last_seen_latest_date": "2026-12-13",
+    "last_seen_latest_url": "https://garyohosu.github.io/WomensMagazine/2026/12/13/2026%E5%B9%B412%E6%9C%8813%E6%97%A5%E7%89%88-%E6%98%A5%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B5%E5%88%86%E7%BF%92%E6%85%A3/",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "womens-magazine"
