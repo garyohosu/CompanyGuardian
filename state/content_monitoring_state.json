@@ -1,16 +1,16 @@
 {
   "ai-broker": {
-    "last_checked_at": "2026-12-16T06:30:28.881035",
+    "last_checked_at": "2026-12-17T06:30:26.750216",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
-    "last_seen_latest_date": "2026-12-15",
-    "last_seen_latest_url": "https://garyohosu.github.io/posts/daily/2026-12-15.html",
+    "last_seen_latest_date": "2026-12-17",
+    "last_seen_latest_url": "https://garyohosu.github.io/posts/daily/2026-12-17.html",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "ai-broker"
   },
   "aozora-daily-translations": {
-    "last_checked_at": "2026-12-16T06:30:34.785775",
+    "last_checked_at": "2026-12-17T06:30:33.021396",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "7ec3d9e0f421f5318035ca5fbecfcfc15f3746d7e3e08a5e49b3bd1e27405648",
     "last_seen_latest_date": "2026-12-14",
@@ -20,21 +20,21 @@
     "target_id": "aozora-daily-translations"
   },
   "auto-ai-blog": {
-    "last_checked_at": "2026-12-16T06:30:25.343569",
+    "last_checked_at": "2026-12-17T06:30:22.671212",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
-    "last_seen_latest_date": "2026-12-15",
-    "last_seen_latest_url": "https://garyohosu.github.io/auto-ai-blog/ai-tools/comparison/2026/12/15/ai-saas-usage-audit.html",
+    "last_seen_latest_date": "2026-12-16",
+    "last_seen_latest_url": "https://garyohosu.github.io/auto-ai-blog/ai-tools/comparison/2026/12/16/ai-asset-inventory-automation.html",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "auto-ai-blog"
   },
   "womens-magazine": {
-    "last_checked_at": "2026-12-16T06:30:33.057013",
+    "last_checked_at": "2026-12-17T06:30:31.260459",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-12-16",
-    "last_seen_latest_url": "https://garyohosu.github.io/WomensMagazine/2026/12/16/2026%E5%B9%B412%E6%9C%8815%E6%97%A5%E7%89%88-%E6%98%A5%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B5%E5%88%86%E7%BF%92%E6%85%A3/",
+    "last_seen_latest_url": "https://garyohosu.github.io/WomensMagazine/2026/12/16/2026%E5%B9%B412%E6%9C%8816%E6%97%A5%E7%89%88-%E6%98%A5%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B5%E5%88%86%E7%BF%92%E6%85%A3/",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "womens-magazine"
