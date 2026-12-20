@@ -15,7 +15,7 @@
 WORKFLOW_NOT_RUNNING
 
 ## 原因要約
-latest_run=none / latest_success=none / latest_commit=none / site_latest=unknown
+latest_run=completed/success/2026-12-12T21:31:27Z / latest_success=2026-12-12T21:31:27Z / latest_commit=2026-12-20T03:01:31Z / site_latest=unknown
 
 ## 推奨修正
 workflow_dispatch で 1 回再実行
@@ -30,7 +30,7 @@ auto-ai-blog は GitHub 認証手段なし (auth=none) のため自動修正ス�
 workflow_dispatch で 1 回再実行
 
 ## 原因
-latest_run=none / latest_success=none / latest_commit=none / site_latest=unknown
+latest_run=completed/success/2026-12-12T21:31:27Z / latest_success=2026-12-12T21:31:27Z / latest_commit=2026-12-20T03:01:31Z / site_latest=unknown
 
 ## 関連 countermeasure
 
