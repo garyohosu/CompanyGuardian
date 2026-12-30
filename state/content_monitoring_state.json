@@ -1,26 +1,26 @@
 {
   "ai-broker": {
-    "last_checked_at": "2026-12-30T06:30:32.974832",
+    "last_checked_at": "2026-12-31T08:36:31.882531",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
-    "last_seen_latest_date": "2026-12-30",
-    "last_seen_latest_url": "https://garyohosu.github.io/posts/daily/2026-12-30.html",
+    "last_seen_latest_date": "2026-12-31",
+    "last_seen_latest_url": "https://garyohosu.github.io/posts/daily/2026-12-31.html",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "ai-broker"
   },
   "aozora-daily-translations": {
-    "last_checked_at": "2026-12-30T06:30:38.228486",
+    "last_checked_at": "2026-12-31T08:36:37.099953",
     "last_progress_changed_at": null,
-    "last_seen_content_hash": "f1f371a893ad590d29cbe084a34fe79349b608e71c4f67f8b287aa83ee742f9f",
-    "last_seen_latest_date": "2026-12-29",
-    "last_seen_latest_url": "https://garyohosu.github.io/AozoraDailyTranslations/works/2026-12-29-madonna-of-the-merchants/index.html",
+    "last_seen_content_hash": "8b297f0ce68a5d0ea1e04bfa4fc15fc3a612fcff1eb6f98a36dc79bfe66728b8",
+    "last_seen_latest_date": "2026-12-30",
+    "last_seen_latest_url": "https://garyohosu.github.io/AozoraDailyTranslations/works/2026-12-30-loquacity/index.html",
     "last_seen_progress_value": null,
-    "last_seen_title": "Madonna of the Merchants",
+    "last_seen_title": "Loquacity",
     "target_id": "aozora-daily-translations"
   },
   "auto-ai-blog": {
-    "last_checked_at": "2026-12-30T06:30:48.852903",
+    "last_checked_at": "2026-12-31T08:36:27.946780",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
     "last_seen_latest_date": "2026-12-21",
@@ -30,11 +30,11 @@
     "target_id": "auto-ai-blog"
   },
   "womens-magazine": {
-    "last_checked_at": "2026-12-30T06:30:36.448935",
+    "last_checked_at": "2026-12-31T08:36:35.584431",
     "last_progress_changed_at": null,
     "last_seen_content_hash": "",
-    "last_seen_latest_date": "2026-12-29",
-    "last_seen_latest_url": "https://garyohosu.github.io/WomensMagazine/2026/12/29/2026%E5%B9%B412%E6%9C%8829%E6%97%A5%E7%89%88-%E6%98%A5%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B5%E5%88%86%E7%BF%92%E6%85%A3/",
+    "last_seen_latest_date": "2026-12-30",
+    "last_seen_latest_url": "https://garyohosu.github.io/WomensMagazine/2026/12/30/2026%E5%B9%B412%E6%9C%8830%E6%97%A5%E7%89%88-%E6%98%A5%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B5%E5%88%86%E7%BF%92%E6%85%A3/",
     "last_seen_progress_value": null,
     "last_seen_title": "",
     "target_id": "womens-magazine"
